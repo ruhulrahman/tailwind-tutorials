@@ -4,8 +4,8 @@
   "description": "Tailwind CSS Playlist lessons by Learn with Sumit",
   "main": "index.js",
   "scripts": {
-    "build": "tailwindcss -i ./src/tailwind.css -o ./output/tailwind.css -w",
-    "build-p": "postcss ./src/tailwind.css -o ./output/tailwind.css -w"
+    "build": "node init && tailwindcss -i ./src/tailwind.css -o ./output/tailwind.css -w",
+    "build-p": "node init && postcss ./src/tailwind.css -o ./output/tailwind.css -w"
   },
   "keywords": [],
   "author": "Learn with Sumit",
